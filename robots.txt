@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://glass-studio-one/sitemap.xml
